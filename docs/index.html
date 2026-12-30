@@ -1,0 +1,93 @@
+<!doctype html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Pokémon Veri Analizi</title>
+<style>
+:root {
+  --bg: #FCFBFD;
+  --kart: #FFFFFF;
+  --metin: #2B2D42;
+  --cerceve: #D8DCE8;
+  --lavanta: #B8B5FF;
+  --nane: #9CE5CB;
+  --seftali: #FFC6A8;
+  --pembe: #FFB3C6;
+}
+* { box-sizing: border-box; }
+body {
+  margin: 0;
+  font-family: system-ui, -apple-system, sans-serif;
+  background: var(--bg);
+  color: var(--metin);
+}
+header {
+  max-width: 1160px;
+  margin: 0 auto;
+  padding: 32px 20px 16px;
+}
+h1 { margin: 0 0 8px; font-size: 2rem; }
+.metrikler {
+  max-width: 1160px;
+  margin: 0 auto 24px;
+  padding: 0 20px;
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(210px, 1fr));
+  gap: 14px;
+}
+.metrik {
+  background: var(--kart);
+  border: 1px solid var(--cerceve);
+  border-top: 6px solid var(--lavanta);
+  border-radius: 14px;
+  padding: 16px;
+}
+.metrik:nth-child(2) { border-top-color: var(--nane); }
+.metrik:nth-child(3) { border-top-color: var(--seftali); }
+.metrik:nth-child(4) { border-top-color: var(--pembe); }
+.metrik span { font-size: 0.85rem; opacity: 0.8; }
+.metrik strong { display: block; font-size: 1.5rem; margin-top: 6px; }
+.izgara {
+  max-width: 1160px;
+  margin: 0 auto 48px;
+  padding: 0 20px;
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(340px, 1fr));
+  gap: 18px;
+}
+.kart {
+  background: var(--kart);
+  border: 1px solid var(--cerceve);
+  border-radius: 16px;
+  padding: 14px;
+}
+.kart h2 { margin: 0 0 10px; font-size: 1rem; }
+.kart img { width: 100%; height: auto; border-radius: 10px; display: block; }
+</style>
+</head>
+<body>
+<header>
+  <h1>Pokémon Veri Analizi Raporu</h1>
+  <p>Temizlenmiş CSV ve Matplotlib grafiklerinden üretilen statik rapor.</p>
+</header>
+<section class="metrikler">
+  <div class="metrik"><span>Toplam Kayıt</span><strong>800</strong></div>
+  <div class="metrik"><span>Ortalama Toplam Puan</span><strong>435.1</strong></div>
+  <div class="metrik"><span>En Güçlü Pokémon</span><strong>MewtwoMega Mewtwo X (780)</strong></div>
+  <div class="metrik"><span>Ana Tür Sayısı</span><strong>18</strong></div>
+</section>
+<main class="izgara">
+<article class="kart"><h2>Nesillere Göre Pokémon Sayısı</h2><img src="grafikler/01_nesil.png" alt="Nesillere Göre Pokémon Sayısı" loading="lazy"></article>
+<article class="kart"><h2>Toplam Puan Dağılımı</h2><img src="grafikler/02_toplam_dagilim.png" alt="Toplam Puan Dağılımı" loading="lazy"></article>
+<article class="kart"><h2>HP ve Attack İlişkisi</h2><img src="grafikler/03_hp_attack.png" alt="HP ve Attack İlişkisi" loading="lazy"></article>
+<article class="kart"><h2>En Çok Görülen 10 Tür</h2><img src="grafikler/04_turler.png" alt="En Çok Görülen 10 Tür" loading="lazy"></article>
+<article class="kart"><h2>Güç Sınıflarına Göre Dağılım</h2><img src="grafikler/05_guc_sinifi.png" alt="Güç Sınıflarına Göre Dağılım" loading="lazy"></article>
+<article class="kart"><h2>Nesillere Göre Ortalama Toplam Puan</h2><img src="grafikler/06_nesil_ortalama.png" alt="Nesillere Göre Ortalama Toplam Puan" loading="lazy"></article>
+<article class="kart"><h2>En Yüksek Ortalama Güce Sahip 10 Tür</h2><img src="grafikler/07_tur_ortalama_guc.png" alt="En Yüksek Ortalama Güce Sahip 10 Tür" loading="lazy"></article>
+<article class="kart"><h2>Defense ve Speed İlişkisi</h2><img src="grafikler/08_defense_speed.png" alt="Defense ve Speed İlişkisi" loading="lazy"></article>
+<article class="kart"><h2>Efsanevi vs Normal Pokémon</h2><img src="grafikler/09_efsanevi_oran.png" alt="Efsanevi vs Normal Pokémon" loading="lazy"></article>
+<article class="kart"><h2>Temel Statların Dağılımı</h2><img src="grafikler/10_istatistik_kutu.png" alt="Temel Statların Dağılımı" loading="lazy"></article>
+</main>
+</body>
+</html>
